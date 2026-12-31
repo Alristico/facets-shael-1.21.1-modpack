@@ -1,0 +1,3 @@
+#Tell each player once, in chat, about the books whose entry says "announce_on_first_join": true,
+#with a [Get it] link. Off silences every announcement; books given on first join are still given.
+announceBooks = true

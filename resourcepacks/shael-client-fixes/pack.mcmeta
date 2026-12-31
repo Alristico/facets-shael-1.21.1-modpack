@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "description": "Shael | NeoVitae sound paths"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^neovitae$",
+        "path": "^sounds[.]json$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Shael | Siren Pole biomes, imperfect rituals and rabbit food"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^neovitae$",
+        "path": "^data_maps/neovitae/imperfect_ritual/imperfect_ritual_stats[.]json$"
+      },
+      {
+        "namespace": "^minecraft$",
+        "path": "^tags/item/rabbit_food[.]json$"
+      }
+    ]
+  }
+}

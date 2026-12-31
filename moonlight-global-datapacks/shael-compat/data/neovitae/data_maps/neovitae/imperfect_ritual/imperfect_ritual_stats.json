@@ -1,0 +1,81 @@
+{
+  "values": {
+    "neovitae:rain": {
+      "activation_cost": 5000,
+      "block": "minecraft:water",
+      "consume_block": false,
+      "lightning_effect": false
+    },
+    "neovitae:resistance": {
+      "activation_cost": 5000,
+      "block": "minecraft:bedrock",
+      "consume_block": false,
+      "lightning_effect": false
+    },
+    "neovitae:zombie": {
+      "activation_cost": 5000,
+      "block": "minecraft:coal_block",
+      "consume_block": false
+    },
+    "animusnv:ritual_hunger": {
+      "activation_cost": 500,
+      "block": "minecraft:bone_block",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_regression": {
+      "activation_cost": 3000,
+      "block": "minecraft:bookshelf",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_enhancement": {
+      "activation_cost": 5000,
+      "block": "minecraft:amethyst_block",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_reduction": {
+      "activation_cost": 1000,
+      "block": "minecraft:quartz_block",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_boundless_skies": {
+      "activation_cost": 10000,
+      "block": "minecraft:ancient_debris",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_clear_skies": {
+      "activation_cost": 1000,
+      "block": "minecraft:glowstone",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_neptune_blessing": {
+      "activation_cost": 2000,
+      "block": "minecraft:prismarine",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_warden": {
+      "activation_cost": 3000,
+      "block": "minecraft:sculk",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_magi": {
+      "activation_cost": 2500,
+      "block": "ars_nouveau:source_gem_block",
+      "consume_block": false,
+      "lightning_effect": true
+    },
+    "animusnv:ritual_iron_heart": {
+      "activation_cost": 2500,
+      "block": "irons_spellbooks:arcane_anvil",
+      "consume_block": false,
+      "lightning_effect": true
+    }
+  }
+}

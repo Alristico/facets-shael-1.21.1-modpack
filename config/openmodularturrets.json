@@ -1,0 +1,1505 @@
+{
+  // Version of this file's layout, used to update old default values. Do not change it.
+  // Minimum: 1
+  // Default: 3
+  "configVersion": 3,
+
+  // Turret behaviour and per-turret stats.
+  "turrets": {
+    // Rockets steer towards their target.
+    // Default: false
+    "canRocketsHome": false,
+
+    // Rocket explosions damage the Ender Dragon (its health is reduced directly).
+    // Default: false
+    "canRocketsHurtEnderDragon": false,
+
+    // Rocket explosions destroy blocks.
+    // Default: false
+    "canRocketsDestroyBlocks": false,
+
+    // Grenade explosions destroy blocks.
+    // Default: false
+    "canGrenadesDestroyBlocks": false,
+
+    // Railgun shots destroy the blocks they hit.
+    // Default: false
+    "canRailgunDestroyBlocks": false,
+
+    // Turrets can conceal themselves without the concealment addon.
+    // Default: false
+    "canTurretsConcealWithoutAddon": false,
+
+    // Turrets need ammo to fire.
+    // Default: true
+    "doTurretsNeedAmmo": true,
+
+    // Attached turrets over their type's maxSimultaneous drop, e.g. after the limit was lowered. If false, the limit only applies to placing new turrets.
+    // Default: false
+    "dropTurretsOverMaxSimultaneous": false,
+
+    // If turrets can target players.
+    // Default: true
+    "globalCanTargetPlayers": true,
+
+    // If turrets can target neutral mobs (cow, sheep, ...).
+    // Default: true
+    "globalCanTargetNeutrals": true,
+
+    // If turrets can target hostile mobs.
+    // Default: true
+    "globalCanTargetMobs": true,
+
+    // Turrets warn players with an audible alarm when they enter the warning range.
+    // Default: true
+    "turretAlarmSound": true,
+
+    // Turrets are breakable with a pickaxe (needs a restart).
+    // Default: false
+    "turretBreakable": false,
+
+    // Trusted players take damage when accidentally hit.
+    // Default: false
+    "turretDamageTrustedPlayers": false,
+
+    // Volume of firing sounds.
+    // Range: 0.0 to 10.0
+    // Default: 4.0
+    "turretSoundVolume": 4.0,
+
+    // Ticks between target searches.
+    // Minimum: 1
+    // Default: 10
+    "turretTargetSearchTicks": 10,
+
+    // Turrets warn players with a message when they enter the warning range.
+    // Default: true
+    "turretWarnMessage": true,
+
+    // Warning distance in blocks, added to the turret range.
+    // Minimum: 0
+    // Default: 5
+    "turretWarningDistance": 5,
+
+    // Disposable turret.
+    "disposable_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 10
+      "baseRange": 10,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 25
+      "baseFireRate": 25,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 2
+      "baseDamage": 2,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 2
+      "powerUsage": 2,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 50.0
+      "baseAccuracyDeviation": 50.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 4
+      "maxSimultaneous": 4,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "damageAmp": 0.05,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Potato cannon turret.
+    "potato_cannon_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 15
+      "baseRange": 15,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 35
+      "baseFireRate": 35,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 3
+      "baseDamage": 3,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 10
+      "powerUsage": 10,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 30.0
+      "baseAccuracyDeviation": 30.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 4
+      "maxSimultaneous": 4,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "damageAmp": 0.05,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Machine gun turret.
+    "machine_gun_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 18
+      "baseRange": 18,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 8
+      "baseFireRate": 8,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 2
+      "baseDamage": 2,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 100
+      "powerUsage": 100,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 30.0
+      "baseAccuracyDeviation": 30.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 4
+      "maxSimultaneous": 4,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.06
+      "damageAmp": 0.06,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Incendiary turret.
+    "incendiary_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 12
+      "baseRange": 12,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 25
+      "baseFireRate": 25,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 2
+      "baseDamage": 2,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 250
+      "powerUsage": 250,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 30.0
+      "baseAccuracyDeviation": 30.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 4
+      "maxSimultaneous": 4,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "damageAmp": 0.05,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Grenade turret.
+    "grenade_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 18
+      "baseRange": 18,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 40
+      "baseFireRate": 40,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 8
+      "baseDamage": 8,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 3000
+      "powerUsage": 3000,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 30.0
+      "baseAccuracyDeviation": 30.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 3
+      "maxSimultaneous": 3,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "damageAmp": 0.08,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Slowing turret.
+    "slowing_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 20
+      "baseRange": 20,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 25
+      "baseFireRate": 25,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 0
+      "baseDamage": 0,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 5000
+      "powerUsage": 5000,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 0.0
+      "baseAccuracyDeviation": 0.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 4
+      "maxSimultaneous": 4,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.0
+      "damageAmp": 0.0,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.0
+      "accuracyUpgrade": 0.0,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Rocket turret.
+    "rocket_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 30
+      "baseRange": 30,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 30
+      "baseFireRate": 30,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 10
+      "baseDamage": 10,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 5000
+      "powerUsage": 5000,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 10.0
+      "baseAccuracyDeviation": 10.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 3
+      "maxSimultaneous": 3,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "damageAmp": 0.08,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Teleporter turret.
+    "teleporter_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 20
+      "baseRange": 20,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 100
+      "baseFireRate": 100,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 0
+      "baseDamage": 0,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 15000
+      "powerUsage": 15000,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 0.0
+      "baseAccuracyDeviation": 0.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 1
+      "maxSimultaneous": 1,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.0
+      "damageAmp": 0.0,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Laser turret.
+    "laser_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 25
+      "baseRange": 25,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 10
+      "baseFireRate": 10,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 4
+      "baseDamage": 4,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 8000
+      "powerUsage": 8000,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 10.0
+      "baseAccuracyDeviation": 10.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 4
+      "maxSimultaneous": 4,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.06
+      "damageAmp": 0.06,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.125
+      "fireRateUpgrade": 0.125,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Railgun turret.
+    "railgun_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 30
+      "baseRange": 30,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 100
+      "baseFireRate": 100,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 25
+      "baseDamage": 25,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 25000
+      "powerUsage": 25000,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 3.0
+      "baseAccuracyDeviation": 3.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 2
+      "maxSimultaneous": 2,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "damageAmp": 0.1,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "fireRateUpgrade": 0.2,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Plasma turret.
+    "plasma_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 20
+      "baseRange": 20,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 60
+      "baseFireRate": 60,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 20
+      "baseDamage": 20,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 50000
+      "powerUsage": 50000,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 8.0
+      "baseAccuracyDeviation": 8.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 1
+      "maxSimultaneous": 1,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "damageAmp": 0.1,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "fireRateUpgrade": 0.2,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Melee turret.
+    "melee_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 1
+      "baseRange": 1,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 20
+      "baseFireRate": 20,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 8
+      "baseDamage": 8,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 2
+      "powerUsage": 2,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 0.0
+      "baseAccuracyDeviation": 0.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 4
+      "maxSimultaneous": 4,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "damageAmp": 0.1,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "fireRateUpgrade": 0.2,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 0
+      "rangeUpgrade": 0,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.0
+      "accuracyUpgrade": 0.0,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Arc turret.
+    "arc_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 15
+      "baseRange": 15,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 60
+      "baseFireRate": 60,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 14
+      "baseDamage": 14,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 40000
+      "powerUsage": 40000,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 0.0
+      "baseAccuracyDeviation": 0.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 1
+      "maxSimultaneous": 1,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "damageAmp": 0.1,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "fireRateUpgrade": 0.2,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Crossbow turret.
+    "crossbow_turret": {
+      // If this turret type can be crafted and placed.
+      // Default: true
+      "enabled": true,
+
+      // Base range in blocks, before range upgrades.
+      // Range: 1 to 100
+      // Default: 15
+      "baseRange": 15,
+
+      // Ticks between shots (shots per second = 20 / value). Lower is faster.
+      // Minimum: 1
+      // Default: 30
+      "baseFireRate": 30,
+
+      // Damage per hit before the damage amp addon.
+      // Minimum: 0
+      // Default: 5
+      "baseDamage": 5,
+
+      // Energy used per shot.
+      // Minimum: 0
+      // Default: 20
+      "powerUsage": 20,
+
+      // Inaccuracy in percent (accuracy = 100 - value). 0 is perfectly accurate.
+      // Range: 0.0 to 100.0
+      // Default: 30.0
+      "baseAccuracyDeviation": 30.0,
+
+      // Maximum number of turrets of this type per base. Only checked when placing, unless turrets.dropTurretsOverMaxSimultaneous is true.
+      // Range: 1 to 6
+      // Default: 4
+      "maxSimultaneous": 4,
+
+      // Share of the target's health added as damage per damage amp addon level.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "damageAmp": 0.05,
+
+      // Fire rate bonus per fire rate upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "fireRateUpgrade": 0.1,
+
+      // Range in blocks added per range upgrade.
+      // Range: 0 to 10
+      // Default: 2
+      "rangeUpgrade": 2,
+
+      // Accuracy bonus per accuracy upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.2
+      "accuracyUpgrade": 0.2,
+
+      // Energy saving per efficiency upgrade.
+      // Range: 0.0 to 1.0
+      // Default: 0.08
+      "efficiencyUpgrade": 0.08,
+
+      // Chance that the recycler addon saves the ammo of a shot.
+      // Range: 0.0 to 1.0
+      // Default: 0.1
+      "recyclerNegateChance": 0.1,
+
+      // Chance that the recycler addon returns extra ammo.
+      // Range: 0.0 to 1.0
+      // Default: 0.05
+      "recyclerAddChance": 0.05
+    },
+
+    // Turrets added by other mods, by turret id. Entries are added and removed with the mods.
+    "addon_turrets": {}
+  },
+
+  // Turret base stats per tier.
+  "bases": {
+    // Tier 1 turret base.
+    "tier_1": {
+      // Energy capacity of the base.
+      // Minimum: 1
+      // Default: 5000
+      "baseMaxCharge": 5000,
+
+      // Maximum energy the base accepts per tick.
+      // Minimum: 1
+      // Default: 50
+      "baseMaxIo": 50,
+
+      // Number of turrets that can be attached to the base.
+      // Minimum: 1
+      // Default: 1
+      "baseMaxTurrets": 1,
+
+      // Stacks each ammo slot of the base holds; it multiplies the slot size with attached inventory expanders too.
+      // Range: 1 to 1000
+      // Default: 1
+      "baseAmmoStacks": 1,
+
+      // Blast resistance (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 5
+      "baseBlastResistance": 5,
+
+      // Hardness (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 20
+      "baseHardness": 20
+    },
+
+    // Tier 2 turret base.
+    "tier_2": {
+      // Energy capacity of the base.
+      // Minimum: 1
+      // Default: 500000
+      "baseMaxCharge": 500000,
+
+      // Maximum energy the base accepts per tick.
+      // Minimum: 1
+      // Default: 100
+      "baseMaxIo": 100,
+
+      // Number of turrets that can be attached to the base.
+      // Minimum: 1
+      // Default: 1
+      "baseMaxTurrets": 1,
+
+      // Stacks each ammo slot of the base holds; it multiplies the slot size with attached inventory expanders too.
+      // Range: 1 to 1000
+      // Default: 1
+      "baseAmmoStacks": 1,
+
+      // Blast resistance (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 10
+      "baseBlastResistance": 10,
+
+      // Hardness (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 30
+      "baseHardness": 30
+    },
+
+    // Tier 3 turret base.
+    "tier_3": {
+      // Energy capacity of the base.
+      // Minimum: 1
+      // Default: 1500000
+      "baseMaxCharge": 1500000,
+
+      // Maximum energy the base accepts per tick.
+      // Minimum: 1
+      // Default: 1000
+      "baseMaxIo": 1000,
+
+      // Number of turrets that can be attached to the base.
+      // Minimum: 1
+      // Default: 2
+      "baseMaxTurrets": 2,
+
+      // Stacks each ammo slot of the base holds; it multiplies the slot size with attached inventory expanders too.
+      // Range: 1 to 1000
+      // Default: 1
+      "baseAmmoStacks": 1,
+
+      // Blast resistance (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 15
+      "baseBlastResistance": 15,
+
+      // Hardness (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 40
+      "baseHardness": 40
+    },
+
+    // Tier 4 turret base.
+    "tier_4": {
+      // Energy capacity of the base.
+      // Minimum: 1
+      // Default: 10000000
+      "baseMaxCharge": 10000000,
+
+      // Maximum energy the base accepts per tick.
+      // Minimum: 1
+      // Default: 2500
+      "baseMaxIo": 2500,
+
+      // Number of turrets that can be attached to the base.
+      // Minimum: 1
+      // Default: 3
+      "baseMaxTurrets": 3,
+
+      // Stacks each ammo slot of the base holds; it multiplies the slot size with attached inventory expanders too.
+      // Range: 1 to 1000
+      // Default: 2
+      "baseAmmoStacks": 2,
+
+      // Blast resistance (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 20
+      "baseBlastResistance": 20,
+
+      // Hardness (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 50
+      "baseHardness": 50
+    },
+
+    // Tier 5 turret base.
+    "tier_5": {
+      // Energy capacity of the base.
+      // Minimum: 1
+      // Default: 100000000
+      "baseMaxCharge": 100000000,
+
+      // Maximum energy the base accepts per tick.
+      // Minimum: 1
+      // Default: 50000
+      "baseMaxIo": 50000,
+
+      // Number of turrets that can be attached to the base.
+      // Minimum: 1
+      // Default: 4
+      "baseMaxTurrets": 4,
+
+      // Stacks each ammo slot of the base holds; it multiplies the slot size with attached inventory expanders too.
+      // Range: 1 to 1000
+      // Default: 2
+      "baseAmmoStacks": 2,
+
+      // Blast resistance (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 25
+      "baseBlastResistance": 25,
+
+      // Hardness (only used if bases.baseBreakable is true).
+      // Minimum: 1
+      // Default: 60
+      "baseHardness": 60
+    },
+
+    // Allow camouflage on turret bases. Requires a restart.
+    // Default: true
+    "allowBaseCamo": true,
+
+    // Turret bases are breakable with tools (using the hardness and blast resistance below).
+    // Default: false
+    "baseBreakable": false,
+
+    // Contraptions (Create, Create Aeronautics) may move turret bases and their turrets, although they are unbreakable; owner, trusted players and settings move along. Anyone who can reach a base with a contraption can move it.
+    // Default: true
+    "allowContraptionMovement": true,
+
+    // Turret bases without an owner keep targeting and firing (at everyone, as nobody is trusted). If false, they stay inert until someone claims them.
+    // Default: false
+    "unownedBasesActive": false,
+
+    // Claiming a block without an owner also claims the unowned turret bases, camouflage traps and passive defense blocks connected to it (turrets connect too). At most this many blocks are walked per claim, nearest first.
+    // Range: 1 to 65536
+    // Default: 1024
+    "claimSpreadLimit": 1024
+  },
+
+  // Targeting lists and access rules.
+  "general": {
+    // Operators may open every base and are never targeted.
+    // Default: false
+    "canOPAccessOwnedBlocks": false,
+
+    // Fake players of machines (e.g. Create deployers) may claim blocks without an owner by right-clicking them.
+    // Default: false
+    "fakePlayersCanClaim": false,
+
+    // Use an allow list for ammo (which items fit into the ammo slots of a base).
+    // Default: true
+    "useWhitelistForAmmo": true,
+
+    // Items usable as disposable ammo, as "namespace:item[,damageBonus]" or "#namespace:tag[,damageBonus]".
+    // The damage bonus defaults to 1.
+    // Default: ["minecraft:cobblestone,2","#minecraft:planks,1"]
+    "ammoAllowList": [
+      "minecraft:cobblestone,2",
+      "#minecraft:planks,1"
+    ],
+
+    // Entities that are never targeted.
+    // Default: ["minecraft:armor_stand"]
+    "mobBlackList": [
+      "minecraft:armor_stand"
+    ],
+
+    // Entities that are always seen as hostile.
+    // Default: ["minecraft:creeper"]
+    "mobForceList": [
+      "minecraft:creeper"
+    ],
+
+    // Entities that are always seen as neutral, overriding their classification.
+    // Meant for passive mod entities that are wrongly classified as hostile.
+    // An entity on both force lists is ignored on both.
+    // Default: ["minecraft:cow"]
+    "neutralForceList": [
+      "minecraft:cow"
+    ]
+  },
+
+  // Energy generation of addons and the generator block.
+  "miscellaneous": {
+    // Energy per tick generated by the solar panel addon.
+    // Minimum: 0
+    // Default: 10
+    "solarPanelAddonGen": 10,
+
+    // Energy per tick generated by the redstone reactor addon.
+    // Minimum: 0
+    // Default: 1600
+    "redstoneReactorAddonGen": 1600,
+
+    // Generator: energy generated per tick while burning fuel, before energy multiplier upgrades.
+    // Range: 1 to 1000000
+    // Default: 40
+    "generatorEnergyPerTick": 40,
+
+    // Generator: energy buffer. It pauses burning while the buffer is full.
+    // Range: 1 to 2000000000
+    // Default: 1000000
+    "generatorCapacity": 1000000,
+
+    // Generator: energy per tick pushed into all neighbours together.
+    // Range: 1 to 2000000000
+    // Default: 65536
+    "generatorMaxOutput": 65536
+  },
+
+  // Hardened blocks, walls and fences per tier.
+  "passiveDefense": {
+    // Tier 1 hardened block, wall and fence.
+    "tier_1": {
+      // Hardness of the hardened block, wall and fence (stone 1.5, obsidian 50).
+      // Range: 0.0 to 1000000.0
+      // Default: 10.0
+      "hardness": 10.0,
+
+      // Explosion resistance of the hardened block, wall and fence (stone 6, obsidian 1200).
+      // Range: 0.0 to 3600000.0
+      // Default: 10.0
+      "explosionResistance": 10.0,
+
+      // Damage a fence deals per hit to entities touching it (up to two hits per second).
+      // Range: 0.0 to 1000000.0
+      // Default: 5.0
+      "fenceDamage": 5.0
+    },
+
+    // Tier 2 hardened block, wall and fence.
+    "tier_2": {
+      // Hardness of the hardened block, wall and fence (stone 1.5, obsidian 50).
+      // Range: 0.0 to 1000000.0
+      // Default: 20.0
+      "hardness": 20.0,
+
+      // Explosion resistance of the hardened block, wall and fence (stone 6, obsidian 1200).
+      // Range: 0.0 to 3600000.0
+      // Default: 20.0
+      "explosionResistance": 20.0,
+
+      // Damage a fence deals per hit to entities touching it (up to two hits per second).
+      // Range: 0.0 to 1000000.0
+      // Default: 6.0
+      "fenceDamage": 6.0
+    },
+
+    // Tier 3 hardened block, wall and fence.
+    "tier_3": {
+      // Hardness of the hardened block, wall and fence (stone 1.5, obsidian 50).
+      // Range: 0.0 to 1000000.0
+      // Default: 30.0
+      "hardness": 30.0,
+
+      // Explosion resistance of the hardened block, wall and fence (stone 6, obsidian 1200).
+      // Range: 0.0 to 3600000.0
+      // Default: 30.0
+      "explosionResistance": 30.0,
+
+      // Damage a fence deals per hit to entities touching it (up to two hits per second).
+      // Range: 0.0 to 1000000.0
+      // Default: 7.0
+      "fenceDamage": 7.0
+    },
+
+    // Tier 4 hardened block, wall and fence.
+    "tier_4": {
+      // Hardness of the hardened block, wall and fence (stone 1.5, obsidian 50).
+      // Range: 0.0 to 1000000.0
+      // Default: 50.0
+      "hardness": 50.0,
+
+      // Explosion resistance of the hardened block, wall and fence (stone 6, obsidian 1200).
+      // Range: 0.0 to 3600000.0
+      // Default: 50.0
+      "explosionResistance": 50.0,
+
+      // Damage a fence deals per hit to entities touching it (up to two hits per second).
+      // Range: 0.0 to 1000000.0
+      // Default: 8.0
+      "fenceDamage": 8.0
+    },
+
+    // Tier 5 hardened block, wall and fence.
+    "tier_5": {
+      // Hardness of the hardened block, wall and fence (stone 1.5, obsidian 50).
+      // Range: 0.0 to 1000000.0
+      // Default: 80.0
+      "hardness": 80.0,
+
+      // Explosion resistance of the hardened block, wall and fence (stone 6, obsidian 1200).
+      // Range: 0.0 to 3600000.0
+      // Default: 80.0
+      "explosionResistance": 80.0,
+
+      // Damage a fence deals per hit to entities touching it (up to two hits per second).
+      // Range: 0.0 to 1000000.0
+      // Default: 9.0
+      "fenceDamage": 9.0
+    }
+  },
+
+  // Inventory expanders per tier.
+  "expanders": {
+    // Tier 1 inventory expander.
+    "tier_1": {
+      // Stacks the expander adds to every ammo slot of a turret base and fuel slot of a generator it is attached to (a slot holds one stack plus those of all attached expanders, times the stacks of its turret base tier).
+      // Range: 0 to 1000
+      // Default: 1
+      "stacks": 1,
+
+      // Hardness of the expander (stone 1.5, obsidian 50).
+      // Range: 0.0 to 1000000.0
+      // Default: 20.0
+      "hardness": 20.0,
+
+      // Explosion resistance of the expander (stone 6, obsidian 1200).
+      // Range: 0.0 to 3600000.0
+      // Default: 5.0
+      "explosionResistance": 5.0
+    },
+
+    // Tier 2 inventory expander.
+    "tier_2": {
+      // Stacks the expander adds to every ammo slot of a turret base and fuel slot of a generator it is attached to (a slot holds one stack plus those of all attached expanders, times the stacks of its turret base tier).
+      // Range: 0 to 1000
+      // Default: 2
+      "stacks": 2,
+
+      // Hardness of the expander (stone 1.5, obsidian 50).
+      // Range: 0.0 to 1000000.0
+      // Default: 40.0
+      "hardness": 40.0,
+
+      // Explosion resistance of the expander (stone 6, obsidian 1200).
+      // Range: 0.0 to 3600000.0
+      // Default: 15.0
+      "explosionResistance": 15.0
+    },
+
+    // Tier 3 inventory expander.
+    "tier_3": {
+      // Stacks the expander adds to every ammo slot of a turret base and fuel slot of a generator it is attached to (a slot holds one stack plus those of all attached expanders, times the stacks of its turret base tier).
+      // Range: 0 to 1000
+      // Default: 3
+      "stacks": 3,
+
+      // Hardness of the expander (stone 1.5, obsidian 50).
+      // Range: 0.0 to 1000000.0
+      // Default: 60.0
+      "hardness": 60.0,
+
+      // Explosion resistance of the expander (stone 6, obsidian 1200).
+      // Range: 0.0 to 3600000.0
+      // Default: 25.0
+      "explosionResistance": 25.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+["Inventory Pets Server Settings"]
+	#Maximum block hardness the Silverfish Pet can tunnel through. -1 = any block. (Dirt 0.5, Stone 1.5, Cobblestone 2, Deepslate 3, Obsidian 50)
+	# Default: -1.0
+	# Range: -1.0 ~ 1000.0
+	silverfishMaxHardness = -1.0

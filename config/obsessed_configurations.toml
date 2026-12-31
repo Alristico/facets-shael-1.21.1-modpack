@@ -1,0 +1,47 @@
+[spawning]
+	#You can boost the frequency of the obsessed stalking its targets by increasing this number (4,000 default), or decrease it by lowering it (minimum=0, maximum effect=6000)
+	stalk_frequency = 4000.0
+	#You can boost the frequency of the original targeting version of the obsessed by increasing this number (2400 default), or decrease it by lowering it (minimum=0, maximum effect=4600)
+	natural_targeter_spawnrate = 2400.0
+	#If a player is not targeted within X seconds of world spawn, targeting will be forced (3600 by default, equivalent to an hour). Set to an extreme high number to effectively disable.
+	guaranteed_initial_targeting_time = 3600.0
+
+[difficulty]
+	#Minimum 1.0, default 5.0. Controls how many obsessed spawns occur before each time its mood decreases automatically. E.g. with default value of 10.0, every eight times it spawns, it will decrease its mood by 1 point (mood range is -5 to 5).
+	obsessed_patience = 8.0
+	#Set to false to disable the lair mechanics entirely. Note that your items should be safe when there, despite it taking them temporarily.
+	obsessed_lair = true
+
+[other]
+	#Set to false to disable the initial welcome text shown to players on first world load
+	splash_text = true
+	#Allow multiple players to be targeted, or only one per world? Set to true if you would like to allow multiple obsessions at a time.
+	allow_multiple_targets = false
+	#Set to false to disable hallucination entities/jumpscares. This includes the bed version, block breaking version, targeter popup, and various spider versions
+	enable_hallucination_entities = true
+	#FALSE by default. If you set this to true, it is recommended to also set Allow Multiple Targets to true. Enables creative/spectator mode players to retain obsessed targeting.
+	"allow_targeting_creative/_spectator_players" = false
+	#Enabled by default. The Obsessed can open wooden doors, replace regular torches with redstone equivalents, and plant wither roses in intruder mode, and break leaves, non-stained glass, and doors when abducting or in certain spider modes. Plus it places blocks sometimes in the mimicking mode. Set to false to prevent these
+	allow_obsessed_griefing = true
+	#If you do not have the above 'allow multiple targets' mode enabled, the obsessed will lose interest after X amount of seconds of its target player not being on the server while other players are present, or being in a non-overworld dimension continuously. 2400 seconds by default (60 minutes).
+	secondsbeforelosinginterestinsingletargetmode = 3600.0
+	#If you would like to add more items that can be given to the obsessed as gifts, simply add their item IDs to this list (mod items will require the mod part, e.g. arphex:scorched_soup).
+	customisegifts = ["gift:id (add as many as you want)", "gift:id"]
+	#The Obsessed can mimic chat messages and remember things you said. This is uncommon and often has a cooldown of up to 2.5 minutes, even if it doesn't answer. Set to false to disable that cooldown.
+	chatcooldown = true
+	#By default, the obsessed is an arachnoid entity, and can transform into its spider form, making up a major portion of the mod's horror aspects. Set to false to disable all spider forms.
+	allowarachnophobiaelements = true
+	#Add names of any mobs here that you don't want the obsessed to be able to attack (IDs of mobs from summon command, or just include mod ID to protect all mobs from that mod)
+	whitelistmobs = ["minecraft:villager", "modname: (another option - ignores all mobs from a particular mod)", "(add as many as you need, replace this)"]
+	#The intruder mode version can rarely steal an item from your chests (one item at a time max, and only from chests' top left slot). You'll later get it back as a deposit gift, with all attributes of the item preserved. Set to false to disable this mechanic.
+	allow_item_stealing = true
+	#Set to false to disable the entity from building structures in your world, including copying yours
+	allow_building_structures = true
+	#If set to true, the obsessed can attempt to steal tamed horses and ride off with them for a short period.
+	horse_stealing = true
+	#With this config file, you can make the Obsessed attack any specified mobs on sight from any mod, simply by adding their registry IDs in this list. It triggers attacks from flee modes, and will not attack invulnerable or invisible mobs. You can target all mobs from a mod by adding an entry like: arphex-
+	mobstoattackonsight = ["the_knocker-", "man_from_the_shadow-"]
+	#Defines the number of seconds before a new player can be abducted in place of an inactive player in the lair (if the inactive player rejoins, they will be kicked from the lair as only one target is allowed in the lair at a time). 30 minutes by default.
+	lairprioritytimer = 1800.0
+	#Defines a limit for how many builds the obsessed can produce per-player and per-target (resets if you are untargeted and then retargeted).
+	buildinglimitperplayer = 5.0
