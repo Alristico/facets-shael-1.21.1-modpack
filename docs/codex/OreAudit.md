@@ -10,6 +10,12 @@ The installed [Mekanism filters](../../config/Mekanism/general.toml) allow ore a
 
 Static review covered installed data definitions, structure palettes, recipes, loot, tags and pack scripts. Dynamic trades, code-driven abilities and actual machine outputs have not been exhaustively tested. One Botany Pots structure failed its gzip checksum. Four MineColonies and Twilight Forest files had trailing data after the gzip stream. [Runtime verification](../Issues.md#8-structure-file-checks) remains open. Their decompressed payloads had no matching IDs. No blanket tag removal or new suppression is authorized by this audit.
 
+## Machine output review
+
+After applying the KubeJS replacements, a scan of common JSON recipe output fields found only one of the 39 suppressed block IDs as a direct result. Four salt dust in a square still craft one `mekanism:block_salt`. The [Excavator](ImmersiveEngineering.md#excavator) and [Laser Drill](IndustrialForegoing.md) now have explicit outputs for reviewed ore rolls. [XyCraft Machines](XyCraftMachines.md) produces no competing ore blocks in its own recipe types.
+
+This check excludes runtime-generated outputs and player-selected tag conversions. Keep the Oredictionificator available and retain JEI entries until the conversion, loot and special-use checks are complete.
+
 ## Suppressed blocks
 
 | Registry ID | Reason to retain in JEI |

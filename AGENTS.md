@@ -103,7 +103,12 @@ Agent notes and other entries can be made below this comment.
 ### 2026-12-30
 
 - Use `docs/codex/ModpackCodex.md` as the index for per-mod change records. Link related pages when a single override affects multiple mods.
-- The Every Compat Pirat hedge error is a generated Botany Pots crop. Its shael-compat override depends on `shael:crops/pirat_hedge`. Check pack priority against generated recipes and the bundled Ratlantis datapack during runtime testing.
+- The December 31 save orders file/shael-compat before everycomp:dynamic_resources and ratlantis. Issue 14 replaces the Pirat-only files with kubejs/server_scripts/shael_hedges.js at the last data stage. Expect 104 pairs. Check the script count and game logs after updates.
+- December 31 14:22 KubeJS counted 104 iterations but 103 legacy recipes failed. Only the first scripted ID (aether/crystal) disappeared from errors. Check distinct runtime IDs under Rhino before assuming a priority problem. Recipe count went from 49,683 to 49,684.
+- The revised shael_hedges.js uses per-crop function scope. Look for four "Shael hedge crops submitted 104/104" lines. These count distinct submissions only. Check RecipeManager separately for legacy errors.
+- December 31 14:41 confirmed all four 104/104 counts and 49,787 recipes (+103), zero hedge errors. Keep per-crop function scope. No pack reordering was needed for Issue 14.
+- Issue 3 uses tools/shael_excavator.py for six mineral mixes including createaddition sphalerite. Seven Industrial Foregoing Laser Drill overrides use output.item, while IE uses output.id. Keep IE preferredOres and AU material groups unchanged pending the overlapping osmium processing tests documented in docs/codex/ImmersiveEngineering.md.
+- December 31 14:55 JEI logged industrialforegoing:laser_ore, immersiveengineering:crusher and immersiveengineering:arc_furnace. No distinct IE Excavator category appeared in the debug log. Verify actual mined outputs separately.
 
 - All seven original loading errors cleared. Gameplay checks are tracked in docs/Issues.md. The failed NeoVitae ritual data map comes from the Animus JAR. The Ratlantis fishing table is inside Rats' bundled datapack.
 - The first launch failed while Prickle created `config/runelic.json`. The generated JSON parsed successfully and the crash did not recur on relaunch. Preserve the file when testing fresh installs.
@@ -117,10 +122,16 @@ Agent notes and other entries can be made below this comment.
 ### 2026-12-31
 
 - Treasure2 ruby and sapphire are intentional exceptions. Preserve native ores alongside AllTheOres. Keep farmable gems out of Treasure2 key recipes and wishing well tags. The generator now manages 29 files.
-- See docs/codex/OreAudit.md before hiding suppressed ores. Mekanism validItemFilters includes c:ores/ and c:raw_materials/. Check nested tags and conversion routes. Almost Unified has no selected groups and no automatic hiding.
+- See docs/codex/OreAudit.md before hiding suppressed ores. Mekanism validItemFilters includes c:ores/ and c:raw_materials/. Check nested tags and conversion routes. Almost Unified now targets 20 tin and osmium ingot recipes. Run python -B tools/check_industrial.py and review docs/codex/IndustrialRecipes.md before expanding. Automatic hiding remains off.
 - December 31 launch verified in logs/almostunified/almostunified.log. Keep the regenerated duplicates.json with its full rule fields and .* exclusion. Ore generation verification passed across all three dimensions. See docs/codex/OreGeneration.md for sample sizes and the sand-only salt rule.
 - Keep the Oredictionificator and its current filters for player conversions when ore or ingot variants must remain. See docs/codex/Mekanism.md.
 
 - Oredictionificator testing is deferred to playtesting and covers 38 ore blocks and 13 raw products across 20 filters. Record runtime results in docs/codex/OreAudit.md under Conversion tests.
 - See docs/alpha.md for Git and CurseForge builds. Refresh manifest pins after mod changes. Keep live options and Draconic Evolution server IDs out of Git. Maintain the two sanitized release templates in tools.
 - Keep player lists, personal JEI hiding settings and generated Papyrus defaults local. Use named KubeJS scripts because the three generated main.js greetings are ignored. Review any intentional SGJourney changes separately before distributing a sanitized config.
+- December 31 industrial test matched all 20 tin and osmium output changes. See docs/codex/IndustrialRecipes.md for the report count discrepancy. JEI separately flagged Undergarden infusing recipes.
+- Environmental Tech 3.3.2 uses its own raw:item_tag selectors for Void Miner drops. Check the 19 same-ID raw:item overrides with tools/shael_void_miner.py. Keep the two uranium output rolls separate for yellow and green focus.
+- December 31 at 13:22 the Pirat error recurred among 104 Every Compat hedge crop errors. See Issue 14 before relying on the earlier successful test.
+- December 31 at 13:38 the Ratlantis fishing loot table also failed again. Check shael-compat activation and priority alongside the Pirat regression.
+- Issue 13 covers 10 Mekanism and 2 XyCraft Machines combining overrides. Aluminum belongs under xycraft_machines/recipe/compat/mek. The original shared tags already accept alternate inputs. Fluorite uses 14 dust, metals use 8 raw.
+- Actually Additions 1.3.26 has 33 active mining_lens recipes and 12 inactive integrations. Preserve the mininglens/xycraft path despite the xycraft_world condition. Seven overrides include fluorite. Five AllTheOres block loot overrides intentionally match Mekanism’s 2–4 gems before Fortune across all sources.

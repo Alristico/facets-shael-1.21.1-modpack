@@ -1,0 +1,20 @@
+{
+  "type": "envirotech:void_miner_drops",
+  "programs": [
+    "envirotech:ore",
+    "envirotech:mineral_ore"
+  ],
+  "item": {
+    "raw:item": "alltheores:salt_ore",
+    "count": 1
+  },
+  "config": [
+    {
+      "weight": 160
+    },
+    {
+      "focus": "envirotech:white",
+      "weight": 1280
+    }
+  ]
+}

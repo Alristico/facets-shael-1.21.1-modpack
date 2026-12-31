@@ -14,3 +14,12 @@
 - [x] Runelic loaded successfully on relaunch with the generated configuration. Fresh installation testing remains open.
 - [x] The [December 30 tests](codex/ModpackCodex.md#test-results) cleared the Siren Pole biome tag, Animus ritual map, Ratlantis fishing table, Pirat hedge recipe and rabbit food tag errors. JEI registered all 13 expected imperfect rituals.
 - [x] The three missing NeoVitae sound warnings and two Animus model errors cleared after correcting resource priority. [Gameplay checks](Issues.md#7-gameplay-checks-after-loading-fixes) remain open.
+
+## 14. Every Compat hedge crops in Botany Pots
+
+The December 31 13:22 world load rejected 104 generated Quark hedge crop recipes across 11 mods, including 66 for Chipped. All reported missing `type` fields. The [Pirat hedge](codex/EveryCompat.md) error returned despite the earlier successful test.
+
+- [x] Confirmed the save loads Every Compat after shael-compat. Replaced the Pirat-only override with a [KubeJS generator](codex/EveryCompat.md) and checked 104 crop and harvest pairs against the failed recipes.
+- [x] On December 31 at 14:22, KubeJS reported 104 pairs with no script errors or skipped items.
+- [x] Moved each crop into its own function scope and added duplicate checks. Offline tests verified all 208 resources and detected simulated duplicate and missing items.
+- [x] **Resolved December 31 at 14:41.** All four counts reached 104/104. Minecraft loaded 49,787 recipes, up by 103, with no Every Compat crop or Shael harvest table errors. Issue 7 covers the Pirat harvest test.

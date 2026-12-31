@@ -13,15 +13,20 @@ The [ore generation rules](codex/OreGeneration.md) are in place. The [initial au
 
 ## 2. Unify industrial recipes
 
-- [ ] Review raw materials, ingots, nuggets, gems, dusts, plates, gears, rods and storage blocks. Choose a preferred output for each interchangeable group using the [provider priorities](codex/OreGeneration.md).
+- [x] Inventory all nine categories. The [industrial recipe review](codex/IndustrialRecipes.md) lists 137 candidate groups, proposed outputs and exceptions.
 - [ ] Check rarity, renewability, compression and decompression routes before changing outputs. Ask for approval when special uses or progression could be affected. Preserve the [Treasure2 exemption](codex/Treasure2.md).
-- [ ] Enable reviewed tags and recipe types incrementally in Almost Unified. Test crafting, smelting and blasting results before expanding coverage. Check for lost recipes or unintended duplicates.
+- [x] Configure the first tin and osmium ingot batch. Static checks matched the 20 intended recipe IDs.
+- [x] Load the test world and compare all 20 [runtime transformations](codex/IndustrialRecipes.md#runtime-verification). Only the intended ingot IDs changed.
+- [ ] Verify the [first batch](codex/IndustrialRecipes.md#first-batch) in JEI and at the crafting table, furnace and blast furnace. Check yields, XP, missing recipes and duplicate displays. Reconcile the two-recipe reporting difference.
+- [ ] Expand only after the batch passes and the relevant machine and special-use checks are complete.
 
 ## 3. Verify machine and mining outputs
 
-- [ ] Test Immersive Engineering processing and excavator outputs before enabling its material groups. Retest after each change.
-- [ ] Check Mekanism Combiner recipes, Actually Additions Mining Lens outputs and XyCraft Machines ore production. Record which suppressed blocks remain obtainable.
-- [ ] Unify approved machine and mining outputs. Verify the resulting item IDs, quantities and processing costs. Preserve Mekanism salt block crafting and storage.
+- [x] Audited [XyCraft Machines](codex/XyCraftMachines.md) and [suppressed block outputs](codex/OreAudit.md#machine-output-review). Mekanism salt block crafting and storage remain intact. Track the [Void Miner](#11-environmental-tech-void-miner), [Lens of the Miner](#12-actually-additions-lens-of-the-miner) and [Combiner](#13-mekanism-combiner) separately.
+- [x] Pinned 11 ore rolls in six [Excavator mixes](codex/ImmersiveEngineering.md#excavator) and seven [Laser Drill recipes](codex/IndustrialForegoing.md). Static comparisons verified all other recipe fields.
+- [x] December 31 at 14:53–14:55, KubeJS validated 85 files and Minecraft loaded 49,787 recipes. No errors implicated the 13 overrides. JEI logged Laser Ore, Crusher and Arc Furnace registration, but no separate Excavator category.
+- [ ] Verify Laser Drill listings in JEI and actual Excavator and Laser Drill outputs. Test XyCraft slurry refining. Verify quantities, item IDs and costs against the codex.
+- [ ] Test overlapping [Crusher and Arc Furnace recipes](codex/ImmersiveEngineering.md#processing-checks) before enabling IE material groups. Retest after each change.
 
 ## 4. Check loot and special uses
 
@@ -46,7 +51,7 @@ The [seven loading errors cleared](codex/ModpackCodex.md#test-results). These ch
 - [ ] [Siren Head](codex/SirenHead.md) — Run `/locate structure siren_head:siren_pole` and inspect a naturally generated pole in fresh terrain.
 - [ ] [Animus](codex/Animus.md) — Activate Hunger with a bone block.
 - [ ] [NeoVitae](codex/NeoVitae.md) — Compare the three base ritual catalysts and costs in JEI with the codex. Activate Zombie with a coal block.
-- [ ] [Rats](codex/Rats.md) — Fish in open water in Ratlantis and verify fish, junk and treasure drops.
+- [ ] [Rats](codex/Rats.md) — After [Issue 17](#17-ratlantis-fishing-regression) clears, fish in open water in Ratlantis and verify fish, junk and treasure drops.
 - [ ] [Every Compat](codex/EveryCompat.md) — Grow a Pirat hedge on dirt in a Botany Pot. Verify one Pirat leaves block per base harvest.
 - [ ] [Pam's HarvestCraft](codex/PamsHarvestCraft2Crops.md) — Test rabbit feeding with carrots, apples, blackberries and melon slices.
 - [ ] [NeoVitae](codex/NeoVitae.md) — Trigger the blood siphon event repeatedly and check playback of the corrected variants.
@@ -64,3 +69,51 @@ The [ore audit](codex/OreAudit.md) found five compressed files that warrant inve
 
 - [ ] Preserve `config/runelic.json` in the distribution and verify a clean first launch without the previous Prickle file creation conflict.
 - [ ] Verify [pack activation](codex/ModpackCodex.md#shared-datapack) on a fresh instance. Check `/datapack list enabled` for `shael-compat`, confirm `shael-client-fixes` loads after Mod Resources and verify KubeJS assets load after Animus.
+
+## 10. Undergarden JEI integration
+
+- [ ] Investigate the December 31 12:56:35 recipe class mismatch for `undergarden:infusing` in UGJEIPlugin. Verify whether infusing recipes appear in JEI. None of the 20 industrial transformations targeted this category.
+
+## 11. Environmental Tech Void Miner
+
+JEI showed the Void Miner as a source of Mekanism osmium ore. Clicking AllTheOres osmium ore showed no acquisition recipe.
+
+- [x] Audited the shared ore recipes and verified [19 Environmental Tech overrides](codex/EnvironmentalTech.md) against the installed recipes. All four ore programs retain their original weights, quantities and dimension rules.
+- [x] December 31 startup validated all 48 KubeJS data files, including the 19 miner overrides. Environmental Tech completed JEI recipe registration without a reported error.
+- [x] Player confirmed the Void Miner appears under AllTheOres osmium ore in JEI and no longer appears under Mekanism osmium ore.
+- [ ] Deferred to playtesting. Confirm actual miner drops using the [in-world checks](codex/EnvironmentalTech.md#runtime-checks-pending).
+
+## 12. Actually Additions Lens of the Miner
+
+- [x] Audited [45 lens recipes](codex/ActuallyAdditions.md) and redirected six metal outputs to AllTheOres. Verified the original weights, host tags, counts and mod conditions.
+- [x] Redirected the fluorite roll to AllTheOres and matched [all five fluorite loot tables](codex/AllTheOres.md#fluorite-mining-yields) to Mekanism’s gem yield.
+- [x] December 31 at 13:36–13:39, KubeJS validated 60 data files and JEI registered the mining lens category. No Lens or fluorite errors appeared.
+- [x] **JEI fixed.** The player verified the Lens of the Miner entries in the running game.
+- [ ] Deferred to playtesting. Check actual lens outputs on stone, deepslate and netherrack. Verify fluorite drops 2–4 gems without enchantments, receives Fortune bonuses and returns the matching block with Silk Touch.
+
+## 13. Mekanism Combiner
+
+- [x] Audited 84 recipes and verified [12 Combiner overrides](codex/Mekanism.md#combiner) for both bases. Only the output IDs changed. Aluminum, lead, osmium, tin and uranium retain shared raw material tags. Fluorite retains its shared dust tag.
+- [x] December 31 at 13:47–13:49, KubeJS validated 72 data files and JEI registered the Combiner category without reported Combiner errors. The player confirmed the correct recipes appear when left-clicking ores in JEI.
+- [ ] Deferred to playtesting. Run the Combiner with Mekanism and AllTheOres raw osmium separately, each with cobblestone and cobbled deepslate. Confirm eight raw items and one base produce one matching AllTheOres ore. Repeat for the other metals and use 14 dust for fluorite.
+
+## 15. Other cross-mod recipe loading errors
+
+The December 31 13:22 world load rejected four cross-mod recipes. Check each reference against the installed mods, correct valid integrations and disable only inapplicable recipes. Verify all four errors clear on reload.
+
+- [ ] **Missing items** — Botany Pots ancient soulberries (`botanypots:allthemodium/crop/ancient_soulberries`) references `allthemodium:ancient_cavevines_plant`. Just Enough Breeding’s `justenoughbreeding:breeding/iceandfire/lightning_dragon` references `iceandfire:dragonegg_amythest`.
+- [ ] **Missing recipe types and conditions** — `factory_blocks:mason_table_old` requires the `chipped:mason_table` serializer. `sgearmetalworks:pbees/uru_metal_bee` requires the `productivebees:bee_exists` condition and `productivebees:advanced_beehive` serializer.
+
+## 16. Create Enchantment Industry and Iron’s Jewelry loot tables
+
+The December 31 13:38 world load rejected seven loot tables with invalid references.
+
+- [ ] **Create Enchantment Industry (6)** — Check missing item IDs for `affix_augmentor`, `creative_bookshelf`, `gem_cutter`, `brass_bookshelf` and `infuser`. Check the missing `stored_entities` component in `ender_woven_bag`. Verify all six block tables load and enabled blocks retain their drops.
+- [ ] **Iron’s Jewelry (1)** — Investigate why `irons_jewelry:generate_jewelry_test_materials` treats `#irons_jewelry:gem` as a resource location. Check whether gameplay uses this test table and confirm the parsing error clears.
+
+## 17. Ratlantis fishing regression
+
+The eighth loot table failure on December 31 was `rats:gameplay/fishing/ratlantis`. The loader found nested entries using `name` where it requires `value`. The [earlier fix](codex/Rats.md) had passed a previous load.
+
+- [ ] Check whether `shael-compat` is enabled and takes priority over the bundled Ratlantis datapack. Compare the [Pirat hedge regression](ResolvedIssues.md#14-every-compat-hedge-crops-in-botany-pots) before changing either override.
+- [ ] Confirm the table loads without errors after restart. Issue 7 tracks the fishing test.

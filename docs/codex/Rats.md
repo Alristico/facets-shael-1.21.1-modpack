@@ -12,4 +12,4 @@ The [test run](ModpackCodex.md#test-results) cleared the Ratlantis fishing table
 
 ## 2026-12-30 — Pirat leaves
 
-The [Every Compat crop](EveryCompat.md) uses a [dedicated harvest table](../../moonlight-global-datapacks/shael-compat/data/shael/loot_table/crops/pirat_hedge.json) to yield one Pirat leaves block per base harvest. This leaves ordinary hedge block drops unchanged.
+The [Every Compat generator](EveryCompat.md) supplies the Pirat hedge crop and its harvest table, yielding one Pirat leaves block per base harvest. Ordinary hedge block drops are unchanged.

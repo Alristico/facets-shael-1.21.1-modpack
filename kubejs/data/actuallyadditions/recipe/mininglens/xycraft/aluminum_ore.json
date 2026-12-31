@@ -1,0 +1,17 @@
+{
+  "type": "actuallyadditions:mining_lens",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "xycraft_world"
+    }
+  ],
+  "ingredient": {
+    "tag": "actuallyadditions:stone_ore_replaceables"
+  },
+  "result": {
+    "id": "alltheores:aluminum_ore",
+    "count": 1
+  },
+  "weight": 250
+}

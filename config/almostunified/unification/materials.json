@@ -2,11 +2,15 @@
   "mod_priorities": ["minecraft", "alltheores", "allthemodium", "kubejs", "mekanism", "industrialforegoing", "enderio", "actuallyadditions"],
   "priority_overrides": {},
   "stone_variants": ["stone", "deepslate", "nether", "end", "kivi", "ancient"],
-  "tags": [],
+  "tags": ["c:ingots/tin", "c:ingots/osmium"],
   "ignored_tags": [],
   "ignored_items": [],
-  "ignored_recipe_types": [".*"],
-  "ignored_recipe_ids": [],
+  "ignored_recipe_types": [
+    "^(?!minecraft:(?:crafting_shaped|crafting_shapeless|smelting|blasting)$).*"
+  ],
+  "ignored_recipe_ids": [
+    "^(?!(?:mekanism:processing/(?:tin|osmium)/ingot/from_(?:block|nuggets|(?:dust|ore|raw)_(?:smelting|blasting))|create:(?:smelting|blasting)/ingot_(?:tin|osmium)_compat_mekanism)$).*"
+  ],
   "recipe_viewer_hiding": false,
   "loot_unification": false,
   "ignored_loot_tables": []

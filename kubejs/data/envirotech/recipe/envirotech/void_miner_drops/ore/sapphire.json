@@ -1,0 +1,20 @@
+{
+  "type": "envirotech:void_miner_drops",
+  "programs": [
+    "envirotech:ore",
+    "envirotech:gemstone_ore"
+  ],
+  "item": {
+    "raw:item": "alltheores:sapphire_ore",
+    "count": 1
+  },
+  "config": [
+    {
+      "weight": 200
+    },
+    {
+      "focus": "envirotech:blue",
+      "weight": 1600
+    }
+  ]
+}

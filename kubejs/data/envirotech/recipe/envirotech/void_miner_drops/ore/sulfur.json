@@ -1,0 +1,20 @@
+{
+  "type": "envirotech:void_miner_drops",
+  "programs": [
+    "envirotech:ore",
+    "envirotech:mineral_ore"
+  ],
+  "item": {
+    "raw:item": "alltheores:sulfur_ore",
+    "count": 1
+  },
+  "config": [
+    {
+      "weight": 222
+    },
+    {
+      "focus": "envirotech:yellow",
+      "weight": 1776
+    }
+  ]
+}

@@ -82,17 +82,16 @@ if not args.from_manifest:
 required = {'config/Mekanism/world.toml', 'config/runelic.json',
             'config/almostunified/startup.json', 'config/almostunified/duplicates.json',
             'config/almostunified/unification/materials.json',
+            'kubejs/server_scripts/shael_hedges.js',
             'kubejs/assets/animusnv/models/block/bloodwood_branch.json',
             'kubejs/assets/animusnv/models/block/stripped_bloodwood_branch.json',
             'resourcepacks/shael-client-fixes/assets/neovitae/sounds.json',
             'resourcepacks/shael-client-fixes/pack.mcmeta',
             'moonlight-global-datapacks/shael-compat/pack.mcmeta'}
 required.update('moonlight-global-datapacks/shael-compat/data/' + p for p in (
-    'everycomp/recipe/q/rats/pirat_from_quark_hedge_crop.json',
     'minecraft/tags/item/rabbit_food.json',
     'neovitae/data_maps/neovitae/imperfect_ritual/imperfect_ritual_stats.json',
     'rats/loot_table/gameplay/fishing/ratlantis.json',
-    'shael/loot_table/crops/pirat_hedge.json',
     'siren_head/tags/worldgen/biome/has_structure/siren_pole_biomes.json'))
 required.update('kubejs/data/' + p for p in json.loads((root / 'tools/shael_ore_files.json').read_text()))
 if required - paths:

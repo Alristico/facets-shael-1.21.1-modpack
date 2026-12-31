@@ -1,0 +1,20 @@
+{
+  "type": "envirotech:void_miner_drops",
+  "programs": [
+    "envirotech:ore",
+    "envirotech:metallic_ore"
+  ],
+  "item": {
+    "raw:item": "alltheores:iridium_ore",
+    "count": 1
+  },
+  "config": [
+    {
+      "weight": 157
+    },
+    {
+      "focus": "envirotech:white",
+      "weight": 1256
+    }
+  ]
+}

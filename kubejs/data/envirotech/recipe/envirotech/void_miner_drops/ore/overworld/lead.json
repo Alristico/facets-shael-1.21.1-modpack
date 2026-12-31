@@ -1,0 +1,30 @@
+{
+  "type": "envirotech:void_miner_drops",
+  "programs": [
+    "envirotech:ore",
+    "envirotech:metallic_ore"
+  ],
+  "item": {
+    "raw:item": "alltheores:lead_ore",
+    "count": 1
+  },
+  "config": [
+    {
+      "weight": 500,
+      "blacklist_dimensions": true,
+      "dimensions": [
+        "minecraft:the_nether",
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "focus": "envirotech:purple",
+      "weight": 4000,
+      "blacklist_dimensions": true,
+      "dimensions": [
+        "minecraft:the_nether",
+        "minecraft:the_end"
+      ]
+    }
+  ]
+}

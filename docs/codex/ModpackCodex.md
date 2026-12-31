@@ -9,12 +9,12 @@ This index tracks changes to individual mods in Shael for Minecraft 1.21.1 and N
 | Mod | Change on 2026-12-30 | Verification |
 | --- | --- | --- |
 | [Animus](Animus.md) | Omit the Malum-only ritual so the other ten imperfect rituals can load. | Loaded without the original error, gameplay test pending |
-| [Every Compat](EveryCompat.md) | Restore the Pirat hedge crop using the installed Botany Pots recipe format. | Loaded without the original error, gameplay test pending |
+| [Every Compat](EveryCompat.md) | Generate 104 Botany Pots hedge crops and matching harvest tables through KubeJS. | All 104 passed loading checks, harvest test pending |
 | [NeoVitae](NeoVitae.md) | Preserve three base rituals in the shared replacement data map. | Loaded without the original error, gameplay test pending |
 | [Pam's HarvestCraft 2 – Crops](PamsHarvestCraft2Crops.md) | Repair rabbit food identifiers while preserving vanilla and Trees entries. | Rabbit food tag loaded, feeding untested |
 | [NeoVitae](NeoVitae.md) | Correct three blood siphon sound paths. | Three warnings cleared, playback untested |
 | [Animus](Animus.md) | Supply two static Bloodwood branch models. | Both model errors cleared, appearance unverified |
-| [Rats](Rats.md) | Repair Ratlantis fishing references and supply the Pirat hedge harvest. | Loaded without the original error, gameplay test pending |
+| [Rats](Rats.md) | Repair Ratlantis fishing references and supply the Pirat hedge harvest. | Pirat crop loads, Ratlantis fishing remains open under Issue 17 |
 | [Siren Head](SirenHead.md) | Update the Siren Pole biome tag for NeoForge. | Loaded without the original error, gameplay test pending |
 
 ## Test results
@@ -31,10 +31,18 @@ Server data fixes use [shael-compat](../../moonlight-global-datapacks/shael-comp
 
 [shael-client-fixes](../../resourcepacks/shael-client-fixes/pack.mcmeta) handles NeoVitae sounds and must load after Mod Resources. The [Animus branch models](Animus.md) load separately through KubeJS assets. Include the folder and enable it on each client when distributing the pack. Check for both resource packs and datapacks separately when testing.
 
+## Industrial recipes
+
+[Material candidates, recipe scope and verification](IndustrialRecipes.md)
+
 ## Ore generation
 
 [Ore and JEI audit](OreAudit.md) · [Almost Unified](AlmostUnified.md) · [AU: Immersive Engineering](AlmostUnifiedIE.md)
 
 [Provider rules, vein sizes and testing](OreGeneration.md)
+
+[Environmental Tech Void Miner](EnvironmentalTech.md) · [Actually Additions Lens of the Miner](ActuallyAdditions.md) · [Mekanism Combiner](Mekanism.md#combiner) · [XyCraft Machines](XyCraftMachines.md)
+
+[Excavator](ImmersiveEngineering.md#excavator) · [Create Crafts & Additions](CreateAddition.md) · [Industrial Foregoing](IndustrialForegoing.md)
 
 [AllTheOres](AllTheOres.md) · [Mekanism](Mekanism.md) · [Immersive Engineering](ImmersiveEngineering.md) · [Extreme Reactors](ExtremeReactors.md) · [Ice and Fire](IceAndFire.md) · [XyCraft World](XyCraftWorld.md) · [Create](Create.md) · [Silent Gems](SilentGems.md) · [Treasure2](Treasure2.md)

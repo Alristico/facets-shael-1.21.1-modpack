@@ -1,0 +1,17 @@
+{
+  "type": "actuallyadditions:mining_lens",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ],
+  "ingredient": {
+    "tag": "actuallyadditions:stone_ore_replaceables"
+  },
+  "result": {
+    "id": "alltheores:silver_ore",
+    "count": 1
+  },
+  "weight": 1000
+}
