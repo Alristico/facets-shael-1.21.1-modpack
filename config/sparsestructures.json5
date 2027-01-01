@@ -1,0 +1,76 @@
+// ### THE MOD REQUIRES A RESTART OF THE GAME TO APPLY CHANGES ###
+{
+  // this is the main spread factor (default is 2)
+  //
+  // tips: a spread factor can be a decimal number (such as 1.5)
+  //       a spread factor of 1 means all structure's placements are not modified (useful if you want to use only custom spread factors)
+  //       a spread factor above 1 means all structures are rarer
+  //       a spread factor below 1 means all structures are more common
+  //       a spread factor of 0 disables all structures entirely
+  "spreadFactor": 1.4,
+
+  // Some structure mods/datapacks do not specify a custom salt or use the same salt for all their structures, which might cause structure overlap.
+  // Enabling this is supposed to reduce this phenomenon, as all structure sets will have their own salt, hashed from their id.
+  // If unsure, leave this enabled.
+  "idBasedSalt": true,
+
+  // this is a list of custom spread factors
+  "customSpreadFactors": [
+    // example of the mansion being doubled in rarity (the mod's default)
+    {
+      "structure": "minecraft:mansion",
+      "factor": 1
+    },
+    // Preserve When Dungeons Arise and Seven Seas placement grids.
+    { "structure": "dungeons_arise:major_structures", "factor": 1.5 },
+    { "structure": "dungeons_arise:minor_structures", "factor": 1.5 },
+    { "structure": "dungeons_arise_seven_seas:minor_structures", "factor": 1.5 },
+    // Preserve all Ice and Fire CE placement grids.
+    { "structure": "iceandfire:cyclops_cave", "factor": 1.5 },
+    { "structure": "iceandfire:dragon_cave", "factor": 1.5 },
+    { "structure": "iceandfire:dragon_roost", "factor": 1.5 },
+    { "structure": "iceandfire:gorgon_temple", "factor": 1.5 },
+    { "structure": "iceandfire:graveyard", "factor": 1.5 },
+    { "structure": "iceandfire:hydra_cave", "factor": 1.5 },
+    { "structure": "iceandfire:mausoleum", "factor": 1.5 },
+    { "structure": "iceandfire:pixie_village", "factor": 1.5 },
+    { "structure": "iceandfire:siren_island", "factor": 1.5 },
+    // The original land set now contains only surface treasure.
+    // All four land sets start at 25 chunks. Scaled spacing is truncated.
+    {
+      "structure": "treasure2:terranean_treasures_set",
+      "factor": 0.5
+    },
+    {
+      "structure": "shael:treasure2_ruins",
+      "factor": 0.96
+    },
+    {
+      "structure": "shael:treasure2_dungeons",
+      "factor": 1.28
+    },
+    {
+      "structure": "shael:treasure2_wither_trees",
+      "factor": 1.6
+    },
+    {
+      "structure": "treasure2:wishing_well_set",
+      "factor": 1.06
+    }
+    // add the structures you want to modify in the format:
+    // (don't forget to remove "//", and use dots for decimal numbers)
+    //
+    // {
+    //     "structure": "namespace:structure_name",
+    //     "factor": number
+    // },
+    //
+    // where "structure" is a structure_set or the name of a structure
+    // /!\ if you put the name of a structure, all structures in its set will be modified
+    // (example: "minecraft:village_plains" will modify all structures in the "villages" set)
+    // see https://minecraft.wiki/w/Tutorials/Custom_structures#Structure_Set for more info
+    //
+    // tip: you can dump all structure sets in a file by running the custom command /dumpstructuresets
+    // tip: the same spread factors rules apply here (set to 0 to disable said structure)
+  ]
+}

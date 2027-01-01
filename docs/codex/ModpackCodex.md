@@ -6,6 +6,10 @@ This index tracks changes to individual mods in Shael for Minecraft 1.21.1 and N
 
 ## Mod records
 
+[Sparse Structures and When Dungeons Arise placement](SparseStructures.md)
+
+[Dungeons2 boss chest compatibility](Dungeons2.md) · [Treasure2](Treasure2.md)
+
 | Mod | Change on 2026-12-30 | Verification |
 | --- | --- | --- |
 | [Animus](Animus.md) | Omit the Malum-only ritual so the other ten imperfect rituals can load. | Loaded without the original error, gameplay test pending |

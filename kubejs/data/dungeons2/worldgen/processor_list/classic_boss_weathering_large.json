@@ -1,0 +1,756 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:block_ignore",
+      "blocks": [
+        {
+          "Name": "minecraft:bedrock"
+        }
+      ]
+    },
+    {
+      "processor_type": "dungeons2:aging",
+      "agings": 2,
+      "rules": [
+        {
+          "block": "dungeonblocks:square_stone_brick",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:mossy_square_stone_brick",
+              "probability": 0.3
+            },
+            {
+              "block": "minecraft:mossy_cobblestone",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "minecraft:stone_bricks",
+          "output_blocks": [
+            {
+              "block": "minecraft:cracked_stone_bricks",
+              "probability": 0.3
+            },
+            {
+              "block": "minecraft:cobblestone",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "minecraft:stone_bricks",
+          "output_blocks": [
+            {
+              "block": "minecraft:mossy_stone_bricks",
+              "probability": 0.43
+            },
+            {
+              "block": "minecraft:mossy_cobblestone",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:stone_bricks_pillar_block",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:cracked_stone_bricks_pillar_block",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:stone_bricks_pillar_block",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:mossy_stone_bricks_pillar_block",
+              "probability": 0.43
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:stone_bricks_pillar_base_block",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:cracked_stone_bricks_pillar_base_block",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:stone_bricks_pillar_base_block",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:mossy_stone_bricks_pillar_base_block",
+              "probability": 0.43
+            }
+          ]
+        },
+        {
+          "block": "minecraft:stone_brick_stairs",
+          "output_blocks": [
+            {
+              "block": "minecraft:mossy_stone_brick_stairs",
+              "probability": 0.3
+            },
+            {
+              "block": "minecraft:mossy_cobblestone_stairs",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:square_stone_brick_stairs",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:mossy_square_stone_brick_stairs",
+              "probability": 0.3
+            },
+            {
+              "block": "minecraft:mossy_cobblestone_stairs",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:square_stone_brick_stairs",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:mossy_square_stone_brick_stairs",
+              "probability": 0.3
+            },
+            {
+              "block": "minecraft:mossy_cobblestone_stairs",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "minecraft:mangrove_stairs",
+          "output_blocks": [
+            {
+              "block": "minecraft:air",
+              "probability": 0.2
+            }
+          ]
+        },
+        {
+          "block": "minecraft:red_carpet",
+          "output_blocks": [
+            {
+              "block": "minecraft:air",
+              "probability": 0.2
+            }
+          ]
+        },
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "output_blocks": [
+            {
+              "block": "minecraft:cracked_polished_blackstone_bricks",
+              "probability": 0.2
+            }
+          ]
+        },
+        {
+          "block": "minecraft:deepslate_tiles",
+          "output_blocks": [
+            {
+              "block": "minecraft:cobbled_deepslate",
+              "probability": 0.2
+            },
+            {
+              "block": "minecraft:cobblestone",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:undead_banner",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:tattered_undead_banner",
+              "probability": 0.6
+            },
+            {
+              "block": "dungeonblocks:bloodstained_undead_banner",
+              "probability": 0.4
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:orc_banner",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:tattered_orc_banner",
+              "probability": 0.6
+            },
+            {
+              "block": "dungeonblocks:bloodstained_orc_banner",
+              "probability": 0.4
+            }
+          ]
+        },
+        {
+          "block": "minecraft:chain",
+          "output_blocks": [
+            {
+              "block": "minecraft:air",
+              "probability": 0.1
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:swinging_chain",
+          "output_blocks": [
+            {
+              "block": "minecraft:air",
+              "probability": 0.1
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:gargoyle_bust",
+          "output_blocks": [
+            {
+              "block": "minecraft:air",
+              "probability": 0.1
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:square_stone_brick_capstone",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:mossy_square_stone_brick_capstone",
+              "probability": 0.3
+            },
+            {
+              "block": "minecraft:air",
+              "probability": 0.1
+            }
+          ]
+        },
+        {
+          "block": "minecraft:tuff",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:mossy_tuff",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "minecraft:tuff",
+          "output_blocks": [
+            {
+              "block": "minecraft:cobblestone",
+              "probability": 0.1
+            },
+            {
+              "block": "dungeonblocks:rubble",
+              "probability": 0.2
+            },
+            {
+              "block": "minecraft:air",
+              "probability": 0.25
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:flagstones",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:cracked_flagstones",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:flagstones",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:mossy_flagstones",
+              "probability": 0.43
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:flagstones",
+          "output_blocks": [
+            {
+              "block": "minecraft:cobblestone",
+              "probability": 0.1
+            },
+            {
+              "block": "minecraft:dirt",
+              "probability": 0.3
+            },
+            {
+              "block": "dungeonblocks:rubble",
+              "probability": 0.25
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:crumbling_stone_bricks",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:crumbling_cracked_stone_bricks",
+              "probability": 0.3
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:crumbling_stone_bricks",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:crumbling_mossy_stone_bricks",
+              "probability": 0.43
+            }
+          ]
+        },
+        {
+          "block": "dungeonblocks:crumbling_cobblestone",
+          "output_blocks": [
+            {
+              "block": "dungeonblocks:crumbling_mossy_cobblestone",
+              "probability": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "probability": 0.2
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:air"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "dungeonblocks:left_large_stone_brick",
+            "probability": 0.3
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "dungeonblocks:mossy_left_large_stone_brick"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "dungeonblocks:left_large_stone_brick",
+            "probability": 0.14
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "dungeonblocks:right_large_stone_brick",
+            "probability": 0.3
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "dungeonblocks:mossy_right_large_stone_brick"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "dungeonblocks:right_large_stone_brick",
+            "probability": 0.14
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "dungeonblocks:square_stone_brick_facade_block",
+            "probability": 0.14
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:cobblestone"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:cobblestone",
+            "probability": 0.15
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "dungeonblocks:rubble"
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:cobblestone",
+            "probability": 0.2
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "minecraft:dirt"
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "dungeons2:sarcophagus",
+      "loot_tables": [
+        {
+          "loot_table": "dungeons2:chests/classic_tomb_deep",
+          "weight": 7
+        },
+        {
+          "loot_table": "dungeons2:chests/classic_hoard",
+          "weight": 3
+        }
+      ],
+      "guardians": [
+        {
+          "entity": "dungeons2:ghoul",
+          "weight": 4
+        },
+        {
+          "entity": "dungeons2:bloody_bones",
+          "weight": 3
+        },
+        {
+          "entity": "dungeons2:tainted_skeleton",
+          "weight": 3
+        },
+        {
+          "entity": "dungeons2:iron_skeleton",
+          "weight": 2
+        }
+      ],
+      "loot_weight": 3,
+      "guardian_weight": 4,
+      "empty_weight": 3
+    },
+    {
+      "processor_type": "dungeons2:rubble_scatter",
+      "broken": {
+        "blocks": [
+          "minecraft:air",
+          "dungeonblocks:rubble",
+          "dungeonblocks:mossy_rubble"
+        ]
+      },
+      "scatter_block": "dungeonblocks:rubble_scatter",
+      "probability": 0.5
+    },
+    {
+      "processor_type": "dungeons2:decoration",
+      "wall_growth": {
+        "probability": 0.04,
+        "bonus": 0.22,
+        "max": 0.55,
+        "blocks": [
+          "minecraft:glow_lichen",
+          "dungeonblocks:lichen",
+          "dungeonblocks:mold"
+        ]
+      },
+      "dirt": {
+        "tags": [
+          "minecraft:dirt"
+        ]
+      },
+      "floor_growth": {
+        "probability": 0.35,
+        "blocks": [
+          {
+            "block": "minecraft:brown_mushroom",
+            "weight": 10
+          },
+          {
+            "block": "minecraft:red_mushroom",
+            "weight": 10
+          },
+          {
+            "block": "minecraft:moss_carpet",
+            "weight": 10
+          },
+          {
+            "block": "minecraft:short_grass",
+            "weight": 10
+          },
+          {
+            "block": "minecraft:fern",
+            "weight": 10
+          },
+          {
+            "block": "minecraft:dead_bush",
+            "weight": 10
+          },
+          {
+            "entity": "dungeons2:shrieker",
+            "weight": 3
+          },
+          {
+            "entity": "dungeons2:violet_fungus",
+            "weight": 3
+          }
+        ]
+      },
+      "hanging_growth": {
+        "probability": 0.3,
+        "blocks": [
+          "minecraft:hanging_roots"
+        ]
+      },
+      "unsupported": {
+        "tags": [
+          "dungeonblocks:corbels",
+          "dungeonblocks:ledges"
+        ]
+      }
+    },
+    {
+      "processor_type": "dungeons2:pot"
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "dungeons2:chest_marker",
+              "Properties": {
+                "facing": "north"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "dungeons2:chest_marker",
+            "Properties": {
+              "facing": "north"
+            }
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "treasure": false
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "dungeons2:chest_marker",
+              "Properties": {
+                "facing": "east"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "dungeons2:chest_marker",
+            "Properties": {
+              "facing": "east"
+            }
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "treasure": false
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "dungeons2:chest_marker",
+              "Properties": {
+                "facing": "south"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "dungeons2:chest_marker",
+            "Properties": {
+              "facing": "south"
+            }
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "treasure": false
+            }
+          }
+        },
+        {
+          "input_predicate": {
+            "predicate_type": "minecraft:blockstate_match",
+            "block_state": {
+              "Name": "dungeons2:chest_marker",
+              "Properties": {
+                "facing": "west"
+              }
+            }
+          },
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "output_state": {
+            "Name": "dungeons2:chest_marker",
+            "Properties": {
+              "facing": "west"
+            }
+          },
+          "block_entity_modifier": {
+            "type": "minecraft:append_static",
+            "data": {
+              "treasure": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "processor_type": "dungeons2:chest",
+      "boss_loot_table": "dungeons2:chests/classic_boss_large",
+      "treasure_rarities": [
+        "treasure2:legendary",
+        "treasure2:mythical"
+      ],
+      "loot_tables": [
+        {
+          "loot_table": "dungeons2:chests/classic_boss_small",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "processor_type": "dungeons2:barrel_loot",
+      "loot_table": "dungeons2:barrels/classic"
+    },
+    {
+      "processor_type": "dungeons2:pedestal_loot"
+    },
+    {
+      "processor_type": "dungeons2:decoration_sweep",
+      "growth": {
+        "blocks": [
+          "minecraft:glow_lichen",
+          "dungeonblocks:lichen",
+          "dungeonblocks:mold"
+        ]
+      },
+      "dirt": {
+        "tags": [
+          "minecraft:dirt"
+        ]
+      },
+      "floor_growth": {
+        "blocks": [
+          "minecraft:brown_mushroom",
+          "minecraft:red_mushroom",
+          "minecraft:moss_carpet",
+          "minecraft:short_grass",
+          "minecraft:fern",
+          "minecraft:dead_bush"
+        ]
+      },
+      "hanging_growth": {
+        "blocks": [
+          "minecraft:hanging_roots"
+        ]
+      },
+      "unsupported": {
+        "tags": [
+          "dungeonblocks:corbels",
+          "dungeonblocks:ledges"
+        ]
+      }
+    },
+    {
+      "processor_type": "dungeons2:hanging_sweep",
+      "hanging": {
+        "blocks": [
+          "minecraft:chain",
+          "dungeonblocks:swinging_chain",
+          "dungeonblocks:dungeon_lantern",
+          "minecraft:lantern",
+          "minecraft:soul_lantern",
+          "dungeonblocks:chandelier",
+          "dungeonblocks:gibbet",
+          "dungeonblocks:meat_hook",
+          "dungeonblocks:censer",
+          "dungeonblocks:manacles"
+        ]
+      }
+    },
+    {
+      "processor_type": "dungeons2:spawner",
+      "boss_mob_set": "dungeons2:large_dungeon_boss",
+      "escort_mob_set": "dungeons2:large_dungeon_escort",
+      "ranged_escort_mob_set": "dungeons2:large_dungeon_escort_ranged",
+      "mob_set": "dungeons2:classic_undead",
+      "marker_block": "dungeons2:spawner_marker",
+      "proximity": 20.0
+    },
+    {
+      "processor_type": "dungeons2:pattern_tile"
+    }
+  ]
+}

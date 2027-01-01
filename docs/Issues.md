@@ -20,6 +20,13 @@ The [ore generation rules](codex/OreGeneration.md) are in place. The [initial au
 - [ ] Verify the [first batch](codex/IndustrialRecipes.md#first-batch) in JEI and at the crafting table, furnace and blast furnace. Check yields, XP, missing recipes and duplicate displays. Reconcile the two-recipe reporting difference.
 - [ ] Expand only after the batch passes and the relevant machine and special-use checks are complete.
 
+### Ars Unification
+
+- [x] Verified the December 31 19:58 world load with Ars Unification 1.2.23. Almost Unified still changed only the 10 tin and 10 osmium ingot outputs. JEI registered Crush and Cut without new errors.
+- [ ] Cast Ars Nouveau’s Crush spell on AllTheOres osmium, tin and aluminum ingots separately. Check for `alltheores:osmium_dust`, `alltheores:tin_dust` and `alltheores:aluminum_dust` respectively. Compare JEI with actual drops and record item IDs, quantities and byproducts.
+- [ ] Repeat for the other eight ingot tags with competing dust recipes — bronze, copper, gold, iron, lead, netherite, steel and uranium. Compare results with the [industrial recipe review](codex/IndustrialRecipes.md) before changing priorities or exclusions.
+- [ ] Investigate why the installed Ender IO SAG Mill logged no Ars Unification processing despite priority 110 in [the server configuration](../config/ars_unification-server.toml). Check whether an eligible SAG Mill recipe appears under Crush and works in game.
+
 ## 3. Verify machine and mining outputs
 
 - [x] Audited [XyCraft Machines](codex/XyCraftMachines.md) and [suppressed block outputs](codex/OreAudit.md#machine-output-review). Mekanism salt block crafting and storage remain intact. Track the [Void Miner](#11-environmental-tech-void-miner), [Lens of the Miner](#12-actually-additions-lens-of-the-miner) and [Combiner](#13-mekanism-combiner) separately.
@@ -117,3 +124,19 @@ The eighth loot table failure on December 31 was `rats:gameplay/fishing/ratlanti
 
 - [ ] Check whether `shael-compat` is enabled and takes priority over the bundled Ratlantis datapack. Compare the [Pirat hedge regression](ResolvedIssues.md#14-every-compat-hedge-crops-in-botany-pots) before changing either override.
 - [ ] Confirm the table loads without errors after restart. Issue 7 tracks the fishing test.
+
+## 18. Dungeons2 boss chest generation crash
+
+- [x] Applied [boss room overrides](codex/Dungeons2.md) and checked all three processor lists against Dungeons2 3.0.2.
+- [x] January 1 restart validated 88 KubeJS data files. The world loaded without reported processor errors. Neither crash-related chunk had a saved entry at the time of inspection.
+- [x] January 1 at 08:26, both (33, -50) and (35, -51) saved at full status. The large boss room generated with the override and its intended loot table. The crash did not recur.
+- [x] The player opened the large Lootr chest at (564, -20, -799) and confirmed the original rewards.
+- [x] The player verified the Relics or Artifacts bonus in the large boss loot table.
+- [ ] Verify small and medium boss rooms and their loot during playtesting.
+
+## 19. When Dungeons Arise placement
+
+- [x] Added [one-way exclusions](codex/Treasure2.md#2027-01-01--when-dungeons-arise-protection) to all six Treasure2 sets. The seed model at 1.5 blocked the known Coliseum and Kisegi Sanctuary intersections.
+- [x] Experiment World 6 passed the [Treasure2 exclusion check](codex/Treasure2.md#2027-01-01--when-dungeons-arise-protection). All 99 saved starts respected the buffer. Other mods intersected Thornborn Towers and Greenwood Pub.
+- [ ] The new placement grid differs from the original. On the original seed, check Coliseum (3, 3) and Sanctuary (-71, 4) against the former ruins (4, 4) and wither tree (-74, 11). Coordinates are chunks.
+- [ ] After the targeted test, evaluate the 32-block Structure Essentials distance check separately with both Dungeons Arise namespaces and vanilla strongholds exempt. Compare generation time and overlap logs before retaining it.

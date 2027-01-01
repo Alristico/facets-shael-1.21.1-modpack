@@ -1,0 +1,2 @@
+#Lets owners and their casts hurt their own summons.
+canAttackOwnSummons = false

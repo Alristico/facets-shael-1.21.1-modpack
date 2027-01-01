@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {
+      "structure": "treasure2:well/wishing_well",
+      "weight": 1
+    },
+    {
+      "structure": "treasure2:well/desert/wishing_well",
+      "weight": 1
+    },
+    {
+      "structure": "treasure2:well/forest/wishing_well",
+      "weight": 1
+    },
+    {
+      "structure": "treasure2:well/jungle/wishing_well",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "exclusion_zone": {
+      "other_set": "dungeons_arise:major_structures",
+      "chunk_count": 8
+    },
+    "spacing": 50,
+    "separation": 35,
+    "salt": 1234567
+  }
+}
