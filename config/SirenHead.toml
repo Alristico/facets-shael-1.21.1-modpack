@@ -1,7 +1,7 @@
 #Should siren head break leaves | reduces spawn frequency in dense forested areas
-"Break leaves" = true
+"Break leaves" = false
 #Should Siren Head cause some destruction while doing melee attacks(won't destroy chests)
-"Destroy Blocks with melee" = true
+"Destroy Blocks with melee" = false
 #Minimum time in ticks until siren head gets 'bored' when wandering around
 "Min waiting time" = 3000.0
 #Maximum time in ticks until siren head gets 'bored' when wandering around
@@ -11,6 +11,6 @@
 #Maximum time in ticks siren head will stalk the player
 "Max stalking time" = 6000.0
 #Minimum delay in ticks between siren head spawn events
-"Min spawn delay" = 14000.0
+"Min spawn delay" = 56000.0
 #Maximum delay in ticks between siren head spawn events
-"Max spawn delay" = 18000.0
+"Max spawn delay" = 72000.0

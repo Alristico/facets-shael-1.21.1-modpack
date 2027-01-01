@@ -6,6 +6,10 @@ This index tracks changes to individual mods in Shael for Minecraft 1.21.1 and N
 
 ## Mod records
 
+[Stargate Journey](StargateJourney.md) · [Better Ocean Monuments](BetterOceanMonuments.md) · [Structure Essentials](StructureEssentials.md)
+
+[Apotheosis tower placement](Apotheosis.md) · [Apothic Compats salvage and progression](ApothicCompats.md)
+
 [Sparse Structures and When Dungeons Arise placement](SparseStructures.md)
 
 [Dungeons2 boss chest compatibility](Dungeons2.md) · [Treasure2](Treasure2.md)

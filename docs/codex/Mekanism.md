@@ -2,6 +2,10 @@
 
 # Mekanism
 
+## 2027-01-01 — Osmium equipment salvage
+
+[Apothic Compats](ApothicCompats.md) now targets AllTheOres osmium ingots for both Mekanism Tools salvage recipes. Verify the Salvaging Table separately from Almost Unified's industrial outputs.
+
 ## Combiner
 
 Of 84 installed Combiner recipes, 12 returned competing ore blocks. The [Mekanism overrides](../../kubejs/data/mekanism/recipe/processing) and [XyCraft Machines aluminum overrides](XyCraftMachines.md) change only the output ID. Each uses one normal cobblestone or one cobbled deepslate from the original tags and returns one matching AllTheOres block. Vanilla outputs remain unchanged.

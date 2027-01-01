@@ -70,6 +70,11 @@
 		[types.lantern.supplementaries]
 			redstone_lantern = true
 
+		[types.lantern.eternal_starlight]
+			eternal_ice_lantern = true
+			haze_ice_lantern = true
+			amaramber_lantern = true
+
 		[types.wood_type.aether]
 			skyroot = true
 
@@ -130,6 +135,15 @@
 			smogstem = true
 			wigglewood = true
 			grongle = true
+
+		[types.wood_type.eternal_starlight]
+			lunar = true
+			northland = true
+			banyin = true
+			scarlet = true
+			torreya = true
+			jinglestem = true
+			cradlewood = true
 
 		[types.leaves_type.aether]
 			skyroot = true
@@ -271,6 +285,16 @@
 			smogstem = true
 			wigglewood = true
 			grongle = true
+
+		[types.leaves_type.eternal_starlight]
+			lunar = true
+			cyan_lunar = true
+			purple_lunar = true
+			northland = true
+			banyin = true
+			scarlet = true
+			torreya = true
+			cradlewood = true
 
 		[entries.wood_type.bibliocraft]
 			table = true

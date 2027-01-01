@@ -13,6 +13,10 @@ The [ore generation rules](codex/OreGeneration.md) are in place. The [initial au
 
 ## 2. Unify industrial recipes
 
+- [x] Verified both [osmium salvage overrides](codex/ApothicCompats.md) against the installed recipes. Only the output ID changed.
+- [x] Test World 83 loaded without salvage recipe errors. JEI logged the Apotheosis salvaging category. Almost Unified still recorded 20 transformations.
+- [ ] Check both JEI entries and salvage Mekanism Tools osmium armor and tools at the Salvaging Table. Expect 1–3 and 0–1 AllTheOres osmium ingots respectively. Repeat tools until a nonzero roll.
+
 - [x] Inventory all nine categories. The [industrial recipe review](codex/IndustrialRecipes.md) lists 137 candidate groups, proposed outputs and exceptions.
 - [ ] Check rarity, renewability, compression and decompression routes before changing outputs. Ask for approval when special uses or progression could be affected. Preserve the [Treasure2 exemption](codex/Treasure2.md).
 - [x] Configure the first tin and osmium ingot batch. Static checks matched the 20 intended recipe IDs.
@@ -36,6 +40,8 @@ The [ore generation rules](codex/OreGeneration.md) are in place. The [initial au
 - [ ] Test overlapping [Crusher and Arc Furnace recipes](codex/ImmersiveEngineering.md#processing-checks) before enabling IE material groups. Retest after each change.
 
 ## 4. Check loot and special uses
+
+- [ ] During progression testing, compare [Allthemodium family gear](codex/ApothicCompats.md) before and at Pinnacle. Record dimension, tier and source for loot and invader drops, including The Other. Check whether repeated salvage bypasses intended mining milestones or makes Unobtainium readily renewable. Preserve all six recipes pending review.
 
 - [ ] Check Create zinc in village structures and Ice and Fire sapphires in dragon cave loot. Review loot replacements individually before enabling them.
 - [ ] Check Silent Gems crops, other dimension variants and beacon payments. Test villager trades, rituals, structure interactions, special abilities and mod-specific tags for affected items.
@@ -136,7 +142,26 @@ The eighth loot table failure on December 31 was `rats:gameplay/fishing/ratlanti
 
 ## 19. When Dungeons Arise placement
 
+### Stargate protection
+
+- [x] Test World Zeta confirmed both gate exemptions, Stargate and DHD block entities at both sites, and no gate intersections. See [the saved-world check](codex/StargateJourney.md#test-world-zeta). The archived seeds differ, so the original monument collision still needs a same-seed test.
+
+- [x] Added [Better Ocean Monuments protection](codex/BetterOceanMonuments.md) for the Terra Stargate and enabled [Structure Essentials](codex/StructureEssentials.md) distance checks. Verified the four gate IDs against Stargate Journey 0.6.56.
+- [ ] Restart and create a fresh world with the recovered Test World 83 seed `-6317908217256374169` (include the minus sign). Generate terrain around all three chunk coordinates. Verify the Terra Stargate at (14, 8), no monument start at (13, 6), and the buried gate at (31, 63). Check both gates and dialing devices for accessibility. Compare overlap logs, generation time and density with the original. Check for unintended effects in other dimensions. Turn off overlap logging after testing.
+- [ ] Option 3, deferred. Investigate a dedicated NeoForge 1.21.1 mod supporting multiple exclusion targets and per-structure priority. Require compatibility with Stargate Journey's unique placements and the existing When Dungeons Arise exclusions. Test whether it protects gates regardless of generation order.
+
+### When Dungeons Arise and tower checks
+
+- [x] Added the eight-chunk major structure exclusion to [all four Apotheosis towers](codex/Apotheosis.md). Verified the placement settings and weights against 8.9.1.
+- [x] Test World 83 had 785 full chunks. The only tower candidate in full terrain (3, 9) fell within the Illager Windmill buffer (6, 3). No tower started there. All eight saved Treasure2 starts cleared the buffer.
+- [ ] Sample more terrain for actual Apotheosis tower starts outside the buffer. Check their footprints.
+- [x] The player accepted the Test World 83 overlaps except for Stargate Journey. No boat or windmill corrections requested.
+
 - [x] Added [one-way exclusions](codex/Treasure2.md#2027-01-01--when-dungeons-arise-protection) to all six Treasure2 sets. The seed model at 1.5 blocked the known Coliseum and Kisegi Sanctuary intersections.
 - [x] Experiment World 6 passed the [Treasure2 exclusion check](codex/Treasure2.md#2027-01-01--when-dungeons-arise-protection). All 99 saved starts respected the buffer. Other mods intersected Thornborn Towers and Greenwood Pub.
 - [ ] The new placement grid differs from the original. On the original seed, check Coliseum (3, 3) and Sanctuary (-71, 4) against the former ruins (4, 4) and wither tree (-74, 11). Coordinates are chunks.
-- [ ] After the targeted test, evaluate the 32-block Structure Essentials distance check separately with both Dungeons Arise namespaces and vanilla strongholds exempt. Compare generation time and overlap logs before retaining it.
+- [x] Enabled the 32-block check with both Dungeons Arise namespaces and vanilla strongholds exempt. Runtime evaluation is tracked above.
+
+## 20. Apothic Compats Skyjade Axe
+
+- [ ] Test World 83 logged two failures for the same affix loot entry, `apothic_compats:deep_aether/skyjade_axe`. Apotheosis rejected the item's loot category. Check the appropriate axe category and verify Ascent and Summit loot in the Aether after correction.

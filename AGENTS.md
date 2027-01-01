@@ -100,6 +100,21 @@ The goal is for players to encounter one consistent version of each material thr
 Agent notes and other entries can be made below this comment.
 -->
 
+- Issue 19 Zeta and Test World 83 have different WorldGenSettings.seed values, verified from simplebackups ZIPs. Read the original level.dat from the archive to reproduce (13, 6). Zeta confirms both gate exemptions but has no nearby monument candidate. Retain overlap logging for the pending regression test.
+
+- Issue 19 trial enables Structure Essentials 32-block global distance and logOverlaps. Seven exemptions include four exact gate IDs. Disable logging after validation. The Better Ocean Monuments set now excludes sgjourney:stargate_pedestal within eight chunks. See docs/codex/StargateJourney.md for the Test World 83 regression check. Option 3 remains deferred.
+
+- Test World 83 registers nine SGJourney dimensions. Abydos desert joins minecraft:has_structure/village_desert, also used by explorify:supply_cache/desert. Rima joins the vanilla mineshaft tag but YUNG's disables vanilla mineshafts. No other external structure matches found in the static biome tag scan. Structure Essentials automatic biome compatibility is off. Its distance blacklist exempts structures without reserving future starts. WDA protection currently applies only to the six Treasure2 sets and Apotheosis towers.
+
+- Test World 83 Terra Stargate belongs to sgjourney:stargate_pedestal, not sgjourney:buried_stargate. Both use custom unique placements. Common gate generation is off. Better Ocean Monuments 4.1.2 has a free exclusion slot. Issue 19 records the actual intersecting starts.
+
+- Test World 83 at 12:24 loaded 50,511 recipes and JEI logged Apotheosis salvaging. Issue 20 concerns a separate Skyjade Axe affix category failure. Issue 19 has only a blocked tower candidate in 785 full chunks. Need actual towers in additional terrain.
+
+- January 1 follow-up supersedes the pre-install osmium finding below. Two KubeJS overrides now change only the salvage output ID. Preserve all six Allthemodium family recipes pending Issue 4. Issue 19 now covers apotheosis:towers alongside six Treasure2 sets. Compare all seven exclusions against dungeons_arise:major_structures candidates in new terrain. See docs/codex/ApothicCompats.md and Apotheosis.md for checks.
+
+- Pre-install review of Apothic Compats 0.2.6.1 (CurseForge file 9620253) found two apothic_compats:salvaging/mekanismtools/osmium_{armor,tools} recipes returning Mekanism ingots outside the Almost Unified allowlist. Check Allthemodium family gear loot and salvage for early progression if installed.
+- January 1 12:03 confirmed Iron's Apothic 3.0.0 requires Iron's Spells 4.0.0+. Keep Iron's Apothic 2.2.9 with Iron's Spells 3.16.5 and Wizard Gear 1.2.0 until Quest Kill Task compatibility is resolved. Apotheosis 8.9.1 reached the title screen at 12:08. World reload still needed. Installed Apothic Compats 0.2.6.1 has 27 Pinnacle-only Allthemodium family affix entries and three pinnacle_melee sets. Salvage itself has no tier gate. Osmium output conflict confirmed, no recipe edits during evaluation.
+
 - Ars Additions 21.4.0 supplies ars_additions:nexus_tower (structure and set). config/ars_additions-common.toml enables it. The bundled 80/20 grid becomes 112/28 under Sparse Structures 1.4. Experiment World 6 had no saved Nexus Tower starts in the 9,820-full-chunk sample.
 
 - 2027-01-01 Issue 19 — Experiment World 6 uses a different major grid. For Inventory Pets 2.3.0 the six structure sets share IDs with their structures. All 209 observed starts matched Sparse Structures 1.4 using absolute Java string hashes of set IDs as salts. Nether and space placements remain unobserved.
