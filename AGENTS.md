@@ -100,6 +100,10 @@ The goal is for players to encounter one consistent version of each material thr
 Agent notes and other entries can be made below this comment.
 -->
 
+- ModpackDiff.md now uses a combined presence table and a Shael version table. Match top-level JARs by CurseForge filename and size. Get versions from a matching NeoForge launch by mod ID. Special mappings include Kotlin For Forge (kotlinforforge), MezzConfig (mezz_config), MoogsEndStructures (mes) and MoogsNetherStructures (mns).
+
+- AllTheLeaks 2.0.0 at 13:02 on January 1 flagged 208 LevelChunks at 9,204 MB, then 13 at 8,577 MB at 13:06. Later sessions also recovered. Compare repeated post-exploration readings before assigning a leak to any mod. CurseForge profile allocation was 10,112 MB.
+
 - Issue 19 Zeta and Test World 83 have different WorldGenSettings.seed values, verified from simplebackups ZIPs. Read the original level.dat from the archive to reproduce (13, 6). Zeta confirms both gate exemptions but has no nearby monument candidate. Retain overlap logging for the pending regression test.
 
 - Issue 19 trial enables Structure Essentials 32-block global distance and logOverlaps. Seven exemptions include four exact gate IDs. Disable logging after validation. The Better Ocean Monuments set now excludes sgjourney:stargate_pedestal within eight chunks. See docs/codex/StargateJourney.md for the Test World 83 regression check. Option 3 remains deferred.
